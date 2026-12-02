@@ -1,0 +1,78 @@
+--
+opposition vieux film/ nouveau film (grogu.jpg / starwars.avif)
+sur 50 ans
+evolution possible grace à l'augmentation des capacités de calculs
+
+--
+graphe moore (moore.png transistorAugmentation.png)
+depuis les années 70 augmentation exponentiel des capacités de calculs
+c'est ce qu'on appelle la loi de moore
+
+Gordon moore donne cette loi en 1965 et prédit que le nombre de transistors double tous les 2 ans.
+
+--
+Un transistor c'est un interrupteur ON/OFF et la brique élémentaire de nos ordinateurs
+plus il y a de transistor plus l'ordinateur est puissant
+
+-- Slide problématique
+Mais est-ce que cette évolution peut réellement continuer?
+Are our computers going to get faster?
+
+--
+Depuis les années 70 nos ordinateurs n'ont pas grossi
+Ils ont même rétréci*
+Donc la taille des composants a diminué avec la taille des transistors.
+
+(ordi année 70 vs 2026) (oldpc.png / newpc.png)
+
+--
+
+Imaginez que vous êtes en train de courir,
+En face de vous un mur en béton épais, le mur vous arrête
+Un mur en papier vous passez au travers.
+
+--
+C'est exactement ce qu'il se passe avec le courant électrique dans les transistors
+Les transistors sont de plus en plus petits (de plus en plus nombreux)
+Donc le mur entre deux transistors de plus en plus fin et le courant passe au travers du mur
+
+–
+Cours un 100m en finale des JO, tu cours tellement fort que tu passes à la file d'à côté par effet tunnel.
+Donc c'est le mauvais couloir qui est déclaré vainqueur : il y a erreur et tu as perdu.
+C'est pareil dans l'ordinateur : la mauvaise donnée va au mauvais endroit.
+
+–
+Il y a un autre problème !
+Comme on met plus de transistors, il y a plus de résistance électrique : le circuit chauffe plus !
+Il chauffe même trop…
+
+–
+C'est un problème pour la loi de Moore : on ne peut pas mettre plus de transistors, plus petits, sans causer des problèmes de calcul dans l'ordinateur et le faire chauffer trop.
+"Fin de la loi de Moore"
+
+–
+Qu'est-ce qu'on fait ?
+Chaleur
+Dark Silicon : on désactive des parties du chip
+(en spécialisant des parties du circuit)
+
+–
+Solution Effet tunnel
+Nouveau matériau pour densifier les transistors
+Mais pas écolo du tout
+
+–
+Réduire l'empreinte de ces nouveaux matériaux et faire la recherche nécessaire pour continuer la loi de Moore serait très très cher.
+Donc pas rentable pour les entreprises concernées, donc personne pour le faire en masse.
+
+–
+Donc… pour nos ordinateurs ?
+Les perfs ne vont plus doubler tous les 2 ans, même beaucoup moins.
+Seul des gains faibles seront atteint régulièrement, avant d'avoir une grande innovation technologique.
+
+–
+Qu'est-ce qu'on y fait ?
+Diversification des outils de calcul -> (GP)GPU, accélérateur pour l'IA
+Regrossir les composants ? -> Besoin de communiquer vite : par fibre optique plutôt que cable électrique
+
+–

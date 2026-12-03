@@ -4,6 +4,7 @@
 - Frames: a single image in a video. A video is made of many frames that come one after another in quick succession.
 - Computing power: how much computation can a computer do in some fixed amount of time.
 - Transistor: basic electronic component that are used to create processors and other kind of computer components (memory, channels, ...). It can be as simple as a on/off switch for electrical current.
+- Processor: main computing unit of a computer.
 - Moore's law: Gordon Moore observed and stated that every 2 years, the amount of transistors inside a fixed-size chip will double.
 - Insulation barrier: natural empty space between two transistors. As it shrinks, electrons can more easily jump from one transistor to another.
 - Electrical resistance: natural heat generation when electrical current goes through an electrical component (even basic wires).
